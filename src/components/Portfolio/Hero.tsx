@@ -46,7 +46,7 @@ const Hero = () => {
 
           {/* Description */}
           <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto leading-relaxed drop-shadow-md">
-            Iniciante na área de desenvolvimento back-end com Java, em busca da primeira oportunidade para aplicar conhecimentos em Spring Boot e criação de APIs.
+            Profissional de desenvolvimento Back-end em Java, com foco em arquiteturas modernas, APIs REST e boas práticas de programação.
           </p>
 
           {/* CTA Buttons */}
