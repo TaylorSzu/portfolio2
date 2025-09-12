@@ -35,9 +35,9 @@ const Skills = () => {
       ]
     },
     {
-      title: "Estudando",
+      title: "Em constante prendizado",
       icon: Database,
-      description: "Tecnologias que estou aprendendo atualmente",
+      description: "Tecnologias que estou me aprofundando atualmente",
       skills: [
         { name: "Spring Boot", description: "Framework para APIs REST em Java" },
         { name: "MySQL", description: "Banco de dados relacional, queries básicas" },
@@ -125,7 +125,7 @@ const Skills = () => {
                     <Layers className="h-5 w-5 text-primary-foreground" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold text-foreground">Aprendendo Atualmente</h3>
+                    <h3 className="text-xl font-semibold text-foreground">Em evolução</h3>
                     <p className="text-sm text-muted-foreground">Sempre evoluindo</p>
                   </div>
                 </CardTitle>
